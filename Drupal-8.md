@@ -5,14 +5,17 @@ Check PHP installed with ionCube, need remove it
 Remove the line with shellexec_output: true from ~/.console/config.yml (probably the last line in the file).
 
 ## Install composer 
-`
+
+`php
 curl -sS https://getcomposer.org/installer -o composer-setup.php
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 `
 
 ## Install drupal console global with composer
-`
+`php
 composer global remove drupal/console
+
 composer clearcache
+
 composer global require drupal/console:@stable
 `
