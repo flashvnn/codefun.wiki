@@ -6,16 +6,14 @@ Remove the line with shellexec_output: true from ~/.console/config.yml (probably
 
 ## Install composer 
 
-`php
+```bash
 curl -sS https://getcomposer.org/installer -o composer-setup.php
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
-`
+```
 
 ## Install drupal console global with composer
-`php
+```bash
 composer global remove drupal/console
-
 composer clearcache
-
 composer global require drupal/console:@stable
-`
+```
