@@ -21,3 +21,15 @@ composer global remove drupal/console
 composer clearcache
 composer global require drupal/console:@stable
 ```
+
+## Render array Properties
+**#type, #theme, and #markup**
+Almost every Render API element at any level of the render array's hierarchy will have one of these properties defined.
+
+**#plain_text**
+
+Specifies that the array provides text that needs to be escaped.
+Example:
+```
+'#plain_text' => t('Hello world!')
+```
