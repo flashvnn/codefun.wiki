@@ -81,7 +81,7 @@ docker-compose up -d
 to restart
 
 ## Mapping directories
-
+```
 version: '3'
 services:
   web:
@@ -93,9 +93,9 @@ services:
     image: mysql
     volumes:
       - ./db-backups:/var/mysql/backups
-
+```
 Specify a sync strategy
-
+```
 version: '3'
 services:
   web:
@@ -107,7 +107,7 @@ services:
     image: mysql
     volumes:
       - ./db-backups:/var/mysql/backups
-
+```
 ## List images
 
 docker images
