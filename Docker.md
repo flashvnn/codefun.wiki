@@ -81,7 +81,8 @@ docker-compose up -d
 to restart
 
 ## Mapping directories
-```
+
+```yml
 version: '3'
 services:
   web:
@@ -95,7 +96,8 @@ services:
       - ./db-backups:/var/mysql/backups
 ```
 Specify a sync strategy
-```
+
+```yaml
 version: '3'
 services:
   web:
