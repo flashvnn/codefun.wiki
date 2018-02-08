@@ -125,17 +125,18 @@ docker pull php
 docker-compose pull
 
 ## Best practices when updating images
+```bash
 docker-compose pull
 docker-compose kill
 docker-compose up -d
-
+```
 In some cases updating an image which already has containers may cause the container to behave unexpectedly. To avoid this, it's best to delete any containers that rely on the images to be updated, first:
-
+```bash
 $ docker-compose kill
 $ docker-compose rm -vf
 $ docker-compose pull
 $ docker-compose up -d
-
+```
 
 ## Delete images
 
