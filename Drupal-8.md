@@ -11,15 +11,11 @@ curl -sS https://getcomposer.org/installer -o composer-setup.php
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 ```
 
-## Install drupal console global with composer
+## Install drupal console global
 ```bash
 curl https://drupalconsole.com/installer -L -o drupal.phar
 mv drupal.phar /usr/local/bin/drupal
 chmod +x /usr/local/bin/drupal
-
-composer global remove drupal/console
-composer clearcache
-composer global require drupal/console:@stable
 ```
 
 ## Render array Properties
