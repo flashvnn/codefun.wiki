@@ -141,3 +141,16 @@ $ docker-compose up -d
 ## Delete images
 
 docker rmi imageNameOrID
+
+## Docker build image
+docker build -t imagename .
+
+## Docker login to docker hub
+docker login
+
+## Docker tag 
+docker tag my_image $DOCKER_ID_USER/my_image
+
+## Docker push 
+docker push $DOCKER_ID_USER/my_image
+
