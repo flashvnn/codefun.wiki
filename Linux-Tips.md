@@ -7,3 +7,28 @@ sudo apt-get install systemd
 ```bash
 sudo /etc/init.d/nginx restart
 ```
+
+## nginx with php fpm
+```
+server {
+        listen 80;
+        server_name drupal8.test www.drupal8.test;
+        root /var/www/drupal8.test;
+        index index.php;
+
+        location / {
+                try_files $uri $uri/ =404;
+        }
+
+        location ~ \.php$ {
+            fastcgi_pass unix:/run/php/php7.1-fpm.sock;
+            include snippets/fastcgi-php.conf;
+            fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        }
+
+        location ~ /\.ht {
+                deny all;
+        }
+}
+
+```
