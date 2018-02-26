@@ -1,3 +1,10 @@
+## Install Acquia Dev Desktop
+Install Microsoft Visual C++ 2010 Redistributable Package before run Acquia Dev Desktop
+```
+https://www.microsoft.com/en-us/download/details.aspx?id=14632
+https://www.microsoft.com/en-us/download/details.aspx?id=5555
+```
+
 ## Issue: Drupal Console PHP Fatal error:  require(): Failed opening required 'drupal.php'
 Check PHP installed with ionCube, need remove it 
 
@@ -29,9 +36,3 @@ Example:
 ```
 '#plain_text' => t('Hello world!')
 ```
-
-## Install Acquia Dev Desktop
-Install Microsoft Visual C++ 2010 Redistributable Package before run Acquia Dev Desktop
-
-https://www.microsoft.com/en-us/download/details.aspx?id=14632
-https://www.microsoft.com/en-us/download/details.aspx?id=5555
