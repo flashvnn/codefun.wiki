@@ -47,3 +47,9 @@ sudo apt-get remove nginx nginx-common # Removes all but config files.
 
 sudo apt-get purge nginx nginx-common # Removes everything.
 ```
+
+## PHP cli check loaded config files
+
+```
+php --ini |grep Loaded
+```
