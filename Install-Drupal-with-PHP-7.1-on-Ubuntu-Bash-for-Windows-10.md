@@ -43,6 +43,20 @@ Make the following changes:
 cgi.fix_pathinfo=0
 ```
 
+Edit PHP-FPM config
+```
+sudo vi /etc/php/7.1/fpm/pool.d/www.conf
+```
+
+comment out 
+```
+listen = /var/run/php/php7.0-fpm.sock;
+```
+and add 
+```
+listen = 127.0.0.1:9000;
+```
+
 Then, restart the PHP-FPM service:
 
 ```
@@ -71,7 +85,7 @@ server {
         }
 
         location ~ \.php$ {
-            fastcgi_pass unix:/run/php/php7.1-fpm.sock;
+            fastcgi_pass 127.0.0.1:9000;
             include snippets/fastcgi-php.conf;
             fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
         }
