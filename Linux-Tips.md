@@ -3,6 +3,11 @@
 sudo apt-get install systemd
 ```
 
+## Remove all php with ubuntu
+```
+sudo apt-get purge php.*
+```
+
 ## restart nginx
 ```bash
 sudo /etc/init.d/nginx restart
