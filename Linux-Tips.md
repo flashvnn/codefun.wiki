@@ -7,6 +7,10 @@ sudo apt-get install systemd
 ```
 sudo apt-get purge php.*
 ```
+**OR**
+```
+sudo apt-get purge `dpkg -l | grep php| awk '{print $2}' |tr "\n" " "`
+```
 
 ## restart nginx
 ```bash
