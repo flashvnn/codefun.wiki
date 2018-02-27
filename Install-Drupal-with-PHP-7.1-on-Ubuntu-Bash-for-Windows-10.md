@@ -50,7 +50,7 @@ sudo vi /etc/php/7.1/fpm/pool.d/www.conf
 
 comment out 
 ```
-listen = /var/run/php/php7.0-fpm.sock;
+listen = /var/run/php/php7.1-fpm.sock;
 ```
 and add 
 ```
