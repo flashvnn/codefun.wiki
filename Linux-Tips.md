@@ -1,3 +1,8 @@
+## Search string in files
+```
+grep -rnw '/path/to/somewhere/' -e 'pattern'
+```
+
 ## systemctl: command not found
 ```bash
 sudo apt-get install systemd
