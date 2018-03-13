@@ -77,3 +77,25 @@ sudo firewall-cmd --permanent --add-port=53/tcp
 sudo firewall-cmd --permanent --add-port=53/udp
 sudo firewall-cmd --reload
 ```
+
+Mail ports
+
+```
+Simple Mail Transfer Protocol (SMTP): 25 on TCP
+Secure SMTP (SMTPS): 465 on TCP
+Mail Submission Agent (MSA): 587 on TCP
+Post Office Protocol 3 (POP3): 110 on TCP
+Secure POP3: 995 on TCP
+Internet Message Access Protocol (IMAP): 143 on TCP
+Secure IMAP (IMAP SSL): 993 on TCP
+
+$ sudo firewall-cmd --permanent --add-port=25/tcp
+$ sudo firewall-cmd --permanent --add-port=465/tcp
+$ sudo firewall-cmd --permanent --add-port=587/tcp
+$ sudo firewall-cmd --permanent --add-port=995/tcp
+$ sudo firewall-cmd --permanent --add-port=993/tcp
+$ sudo firewall-cmd --permanent --add-port=143/tcp
+$ sudo firewall-cmd --permanent --add-port=110/tcp
+$ sudo firewall-cmd --reload
+
+```
