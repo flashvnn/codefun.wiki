@@ -71,3 +71,9 @@ passwd testuser1
 useradd testuser2 -g 1002
 passwd testuser2
 ```
+## CentOS 7 open port
+```
+sudo firewall-cmd --permanent --add-port=53/tcp
+sudo firewall-cmd --permanent --add-port=53/udp
+sudo firewall-cmd --reload
+```
