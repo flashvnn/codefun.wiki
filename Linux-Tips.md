@@ -58,3 +58,16 @@ sudo apt-get purge nginx nginx-common # Removes everything.
 ```
 php --ini |grep Loaded
 ```
+
+## Add new user and password
+```
+useradd testuser
+passwd testuser
+```
+Add new user to group
+```
+useradd testuser1 -G testgroup
+passwd testuser1
+useradd testuser2 -g 1002
+passwd testuser2
+```
