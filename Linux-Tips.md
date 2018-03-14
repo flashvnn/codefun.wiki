@@ -52,6 +52,10 @@ sudo apt-get remove nginx nginx-common # Removes all but config files.
 
 sudo apt-get purge nginx nginx-common # Removes everything.
 ```
+## Client-side-certificate Nginx
+```
+https://fardog.io/blog/2017/12/30/client-side-certificate-authentication-with-nginx/
+```
 
 ## PHP cli check loaded config files
 
