@@ -1,3 +1,8 @@
+## List top 5 biggestfiles
+```bash
+du -a /var | sort -n -r | head -n 10
+``` 
+
 ## Search string in files
 ```
 grep -rnw '/path/to/somewhere/' -e 'pattern'
