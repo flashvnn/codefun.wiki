@@ -11,6 +11,56 @@ debian is the image name of the container we want to run. We'll see later how to
 /bin/bash is the command we wanted to run in the container.
 The two switches, -i, and -t could have also been combined: -it.
 
+## Docker Notes
+
+### Download docker:
+	docker pull php:5.6-apache
+
+### First time run and start docker with container name “app1” mapping machine port 80 container port 80. After call run can’t mapping port, must commit and call run again with new commit.
+	docker run —name app1 -d -p 80:80 -it -v “$PWD”:/var/www/html php:5.6-apache
+	
+### Run Docker with param —privileged to make iptables work.
+
+### Stop running Docker with name “app1”
+	docker stop app1
+
+### Start docker “app1” after stop
+	docker start app1
+
+### Remove container name “app1”
+	docker rm -f app1
+
+### List running docker and find port, use with -a to show all docker
+	docker ps
+	docker ps -a
+
+### Login to docker container name “app1” to run command line
+	docker exec -i -t app1 /bin/bash
+
+### Commit docker to store current state of container, running docker ps -a to get container_id
+	docker commit container_id  REPOSITORY[:TAG]
+
+### Build new docker from Dockerfile with name “app1:php-5.6”, note last dot in command
+	docker build -t app1:php-5.6 .
+
+### Save docker to tar file
+	docker save app1:php-5.6 > ~/app1-php-56.tar
+
+### Quick run command-line in docker container name “app1”
+	docker exec -d app1 chmod 777 /var/www/html/wp-content/uploads/
+
+### Docker Compose
+	“Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a Compose file to configure your application’s services. Then, using a single command, you create and start all the services from your configuration.”
+
+### Run Docker Compose
+	docker-compose up -d
+
+### Add volume in docker-compose
+	volumes:
+          - “host-dir:container-dir”
+
+### Display volume
+	docker volume ls
 
 ## To run a container in the background
 docker run -d image_name /path/to/command
