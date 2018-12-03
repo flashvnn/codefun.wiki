@@ -1,3 +1,8 @@
+## Check request is AJAX Form Request
+```php
+$request->query->has(static::AJAX_FORM_REQUEST))
+```
+
 ## Install Acquia Dev Desktop
 Install Microsoft Visual C++ 2010 Redistributable Package before run Acquia Dev Desktop
 ```
