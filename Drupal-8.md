@@ -1,3 +1,28 @@
+## Set default value for view filter
+```php
+/**
+ * Implements hook_form_BASE_FORM_ID_alter().
+ */
+function ps_line_helper_form_views_exposed_form_alter(&$form, FormStateInterface $form_state, $form_id) {
+  $storge = $form_state->getStorage();
+  if ($storge['view']->id() === 'view_news') {
+    if (isset($form['changed_date_select']['#options']) && count($form['changed_date_select']['#options']) > 1) {
+      if (isset($form['changed_date_select']['#options']['All'])) {
+        $user_input = $form_state->getUserInput();
+        if (isset($user_input['changed_date_select']) && $user_input['changed_date_select'] === 'All') {
+          next($form['changed_date_select']['#options']);
+          $key = key($form['changed_date_select']['#options']);
+          $form['changed_date_select']['#default_value'] = $key;
+          $user_input['changed_date_select'] = $key;
+          $form_state->setUserInput($user_input);
+        }
+      }
+    }
+  }
+
+}
+```
+
 ## Check request is AJAX Form Request
 ```php
 $request->query->has(static::AJAX_FORM_REQUEST))
