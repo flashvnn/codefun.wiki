@@ -1,5 +1,3 @@
-Reference: https://github.com/tawanda/cheetsheets/blob/master/supervisord%20cheat%20sheet
-
 ##############
 If supervisor is misbehaving
 
@@ -10,7 +8,7 @@ supervisorctl status
 
 ############
 
-Initial setup
+**Initial setup**
 
 apt-get install supervisor
 
