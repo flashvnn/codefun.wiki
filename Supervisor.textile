@@ -48,6 +48,7 @@ Let’s create a group, add ourselves to it by doing the following
 
 
 groupadd supervisor
+
 usermod -a -G supervisor <myusername>
 
 After logging-out/logging-in (so that the new group membership takes effect), 
