@@ -1,3 +1,10 @@
+## Check entity bundle has traslated
+```php
+  $content_translation_manager = \Drupal::service('content_translation.manager');
+  $compatible = $content_translation_manager->isEnabled('node', 'general');
+```
+
+
 ## Get list field of bundle
 ```php
 $entityManager = \Drupal::service('entity_field.manager');
