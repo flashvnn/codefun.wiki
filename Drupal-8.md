@@ -1,3 +1,15 @@
+## Get list field of bundle
+```php
+ $entity_type_id = 'node';
+  $bundle = 'article';
+  foreach (\Drupal::entityManager()->getFieldDefinitions($entity_type_id, $bundle) as $field_name => $field_definition) {
+    if (!empty($field_definition->getTargetBundle())) {
+      $bundleFields[$entity_type_id][$field_name]['type'] = $field_definition->getType();
+      $bundleFields[$entity_type_id][$field_name]['label'] = $field_definition->getLabel();
+    }
+  }
+```
+
 ## Get entity bundle of entity type
 ```php
   /**
