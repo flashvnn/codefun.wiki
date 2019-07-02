@@ -1,3 +1,29 @@
+## Get entity bundle of entity type
+```php
+  /**
+   * Get entity bundle options.
+   *
+   * @param $entity_type_id
+   *   The entity type identifier.
+   *
+   * @return array
+   *   An array of entity bundle options.
+   */
+  protected function getEntityBundleOptions($entity_type_id) {
+    $options = [];
+
+    foreach ($this->entityTypeBundleInfo->getBundleInfo($entity_type_id) as $name => $definition) {
+      if (!isset($definition['label'])) {
+        continue;
+      }
+      $options[$name] = $definition['label'];
+    }
+
+    return $options;
+  }
+```
+
+
 ## Set default value for view filter
 ```php
 /**
