@@ -1,4 +1,11 @@
-## Check entity bundle has traslated
+## Edit Drupal config
+```php
+  $config_factory = \Drupal::configFactory();
+  $langcode = $config_factory->get('system.site')->get('langcode');
+  $config_factory->getEditable('system.site')->set('default_langcode', $langcode)->save();
+```
+
+## Check entity bundle has translated
 ```php
   $content_translation_manager = \Drupal::service('content_translation.manager');
   $compatible = $content_translation_manager->isEnabled('node', 'general');
