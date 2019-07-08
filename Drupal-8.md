@@ -3,7 +3,7 @@
 ```php
 // Move file entity.
 $file = \Drupal\file\Entity\File::load($fid);
-file_move(FileInterface $source, 'path/to/destination');
+file_move(FileInterface $source, 'public://newlocation/demo.jpg');
 
 ```
 
