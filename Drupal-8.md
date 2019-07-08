@@ -1,3 +1,12 @@
+## File with Drupal 8
+
+```php
+// Move file entity.
+$file = \Drupal\file\Entity\File::load($fid);
+file_move(FileInterface $source, 'path/to/destination');
+
+```
+
 ## Edit Drupal config
 ```php
   $config_factory = \Drupal::configFactory();
