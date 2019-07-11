@@ -1,3 +1,9 @@
+## Drupal 8 install offline with other language
+```php
+https://drupal.stackexchange.com/questions/164172/problem-installing-in-local-the-translation-server-is-offline
+Copy translate file to folder sites/default/files/translations
+```
+
 ## File with Drupal 8
 
 ```php
