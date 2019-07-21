@@ -27,6 +27,9 @@ file_move(FileInterface $source, 'public://newlocation/demo.jpg');
 
 ## Check entity bundle has translated
 ```php
+  if(!\Drupal::has('content_translation.manager')){
+    return false;
+  }
   $content_translation_manager = \Drupal::service('content_translation.manager');
   $compatible = $content_translation_manager->isEnabled('node', 'general');
 ```
