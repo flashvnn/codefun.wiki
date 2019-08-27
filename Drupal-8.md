@@ -1,3 +1,13 @@
+## Use Drupal Ajax Command with javascript 
+```js
+var ajax = new Drupal.Ajax(false, false, {
+  url: Drupal.url('path/to/controller')
+});
+ajax.execute().done(function () {
+  alert('Done');
+});
+```
+
 ## Letencrypt
 ```php
 https://gist.github.com/flashvnn/82f8707b141b6adfee998d9588fac927
